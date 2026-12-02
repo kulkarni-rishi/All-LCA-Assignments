@@ -1,0 +1,10 @@
+𝐏𝐫𝐨𝐛𝐥𝐞𝐦 𝐒𝐭𝐚𝐭𝐞𝐦𝐞𝐧𝐭 : 𝐖𝐫𝐢𝐭𝐞 𝐚 𝐏𝐲𝐭𝐡𝐨𝐧 𝐩𝐫𝐨𝐠𝐫𝐚𝐦 𝐭𝐨 𝐜𝐡𝐞𝐜𝐤 𝐭𝐡𝐚𝐭 𝐚 𝐬𝐭𝐫𝐢𝐧𝐠 𝐜𝐨𝐧𝐭𝐚𝐢𝐧𝐬 𝐨𝐧𝐥𝐲 𝐚 𝐜𝐞𝐫𝐭𝐚𝐢𝐧 𝐬𝐞𝐭 𝐨𝐟 𝐜𝐡𝐚𝐫𝐚𝐜𝐭𝐞𝐫𝐬 (𝐢𝐧 𝐭𝐡𝐢𝐬 𝐜𝐚𝐬𝐞 𝐚-𝐳, 𝐀-𝐙 𝐚𝐧𝐝 0-9).
+
+# Import regular expression module
+
+import re
+s = input("Enter a string :")
+if re.match("[a-zA-Z0-9]+",s) is not None: 
+    print("String contains only letters and numbers.")
+else:
+    print("String contains invalid characters:")
